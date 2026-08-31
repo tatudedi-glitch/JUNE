@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Untuk DITA ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+
+    <!-- ======================
+         LOADING
+    ======================= -->
+
+    <div id="loading">
+
+        <div class="loading-heart">♥</div>
+
+        <p>Menyiapkan sesuatu untuk June...</p>
+
+        <div class="loading-bar">
+            <span id="loadingProgress"></span>
+        </div>
+
+    </div>
+
+
+    <!-- ======================
+         THREE JS
+    ======================= -->
+
+    <canvas id="galaxy"></canvas>
+
+
+    <!-- ======================
+         MAIN
+    ======================= -->
+
+    <main class="wrapper">
+
+        <section class="card">
+
+            <div class="top">
+
+                <span class="line"></span>
+
+                <span>
+                    A LITTLE MESSAGE FOR YOU
+                </span>
+
+                <span class="line"></span>
+
+            </div>
+
+
+            <!-- HEART -->
+
+            <div class="heart-container">
+
+                <div class="orbit orbit-one"></div>
+
+                <div class="orbit orbit-two"></div>
+
+                <div class="heart-3d">
+                    ❤️
+                </div>
+
+            </div>
+
+
+            <p class="for-you">
+                Untuk seseorang yang masih
+                punya tempat di hati...
+            </p>
+
+
+            <h1>
+                DITA
+            </h1>
+
+
+            <div class="separator">
+                <span></span>
+                ♥
+                <span></span>
+            </div>
+
+
+            <!-- MESSAGE -->
+
+            <div class="message">
+
+                <p>
+                    Hai, Dit...
+                </p>
+
+                <p>
+                    Aku sebenarnya nggak tahu harus
+                    mulai dari mana.
+                </p>
+
+                <p>
+                    Tapi semakin aku mencoba melupakan,
+                    semakin aku sadar kalau ada seseorang
+                    yang masih aku rindukan.
+                </p>
+
+                <p>
+                    Aku rindu obrolan kita.
+                    Aku rindu tawa kita.
+                    Aku rindu hal-hal kecil
+                    yang dulu terasa sederhana.
+                </p>
+
+                <p>
+                    Mungkin kita memang pernah salah.
+                    Mungkin hubungan kita juga nggak sempurna.
+                </p>
+
+                <p>
+                    Tapi kalau boleh jujur...
+                    sampai sekarang aku masih ingin
+                    memperbaiki semuanya.
+                </p>
+
+            </div>
+
+
+            <!-- QUESTION -->
+
+            <div class="question">
+
+                <small>
+                    ONE LAST QUESTION
+                </small>
+
+                <h2>
+                    DITA...
+                </h2>
+
+                <h3>
+                    Mau nggak kita
+                    <span>mulai lagi?</span>
+                </h3>
+
+                <p>
+                    Bukan untuk mengulang masa lalu,
+                    tapi membuat cerita baru yang
+                    lebih baik dari sebelumnya.
+                </p>
+
+            </div>
+
+
+            <!-- BUTTON AREA -->
+
+            <div
+                id="buttonArea"
+                class="button-area"
+            >
+
+                <button
+                    id="yesButton"
+                    class="btn yes"
+                >
+                    ❤️ MAU BALIKAN
+                </button>
+
+
+                <button
+                    id="noButton"
+                    class="btn no"
+                >
+                    😭 TIDAK MAU
+                </button>
+
+            </div>
+
+
+            <div class="hint">
+
+                Jangan salah pilih ya 😏
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ======================
+         SUCCESS
+    ======================= -->
+
+    <div
+        id="success"
+        class="success"
+    >
+
+        <div class="success-overlay"></div>
+
+
+        <div class="success-card">
+
+            <div class="success-heart">
+                ❤️
+            </div>
+
+
+            <div class="success-label">
+                THE ANSWER I WAS HOPING FOR
+            </div>
+
+
+            <h2>
+                Yesss! 🥹
+            </h2>
+
+
+            <h3>
+                June mau balikan ❤️
+            </h3>
+
+
+            <p>
+                Kalau begitu kita mulai lagi ya.
+                <br><br>
+
+                Kali ini aku nggak mau mengulang
+                kesalahan yang sama.
+
+                Aku mau kita membuat cerita baru,
+                dengan versi kita yang lebih baik.
+            </p>
+
+
+            <div class="signature">
+
+                From someone who still
+                chooses you...
+
+                <strong>
+                    ❤️ Always
+                </strong>
+
+            </div>
+
+
+            <!-- WHATSAPP -->
+
+            <a
+                id="whatsappButton"
+                class="whatsapp"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                💬 BALAS AKU DI WHATSAPP
+            </a>
+
+
+            <p class="whatsapp-note">
+                Pesan balasan sudah disiapkan ❤️
+            </p>
+
+
+            <button
+                id="restart"
+                class="restart"
+            >
+                ↻ Lihat lagi
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
